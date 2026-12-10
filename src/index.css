@@ -1325,8 +1325,8 @@ main:has(.metal-marketplace-page) + .footer-main {
   .marketplace-mobile-nav > button:first-child { font-size: 20px; }
   .marketplace-mobile-nav button { white-space: nowrap; }
   .marketplace-landing-page .marketplace-main-hero {
-    min-height: 442px;
-    height: 442px;
+    min-height: 414px;
+    height: 414px;
     align-items: flex-start;
     padding: 80px 0 0;
     background: #08733e;
@@ -1337,7 +1337,7 @@ main:has(.metal-marketplace-page) + .footer-main {
     top: 50px;
     left: 0;
     z-index: 6;
-    width: 118px;
+    width: 106px;
     height: auto;
     max-width: none;
   }
@@ -1363,11 +1363,11 @@ main:has(.metal-marketplace-page) + .footer-main {
   }
   .marketplace-hero-underline {
     position: absolute;
-    left: -3px;
+    left: -2px;
     right: -2px;
-    bottom: -4px;
-    width: calc(100% + 5px);
-    height: 9px;
+    bottom: -3px;
+    width: calc(100% + 4px);
+    height: 8px;
     z-index: -1;
   }
   .marketplace-main-hero .marketplace-hero-subtitle {
@@ -1377,10 +1377,10 @@ main:has(.metal-marketplace-page) + .footer-main {
     line-height: 1.38;
   }
   .marketplace-main-hero .marketplace-hero-search-form {
-    width: min(326px, 100%);
-    max-width: 326px;
-    margin: 14px auto 0;
-    padding: 4px 5px 4px 10px;
+    width: min(322px, 100%);
+    max-width: 322px;
+    margin: 13px auto 0;
+    padding: 4px 4px 4px 9px;
     border-radius: 10px;
     gap: 4px;
     flex-direction: row;
@@ -1388,23 +1388,25 @@ main:has(.metal-marketplace-page) + .footer-main {
     box-shadow: 0 8px 20px rgba(4, 46, 22, 0.24);
   }
   .marketplace-main-hero .marketplace-hero-search-field {
-    min-height: 30px;
-    padding: 0 2px;
+    min-height: 28px !important;
+    padding: 0 2px !important;
   }
   .marketplace-main-hero .marketplace-hero-search-input-wrap {
-    gap: 6px;
+    gap: 5px;
   }
   .marketplace-main-hero .marketplace-hero-search-icon {
     width: 13px;
     height: 13px;
   }
   .marketplace-main-hero .marketplace-hero-search-input-wrap input {
-    font-size: 10px;
+    min-height: 30px;
+    height: 30px;
+    font-size: 9.5px;
     line-height: 1.25;
   }
   .marketplace-main-hero .marketplace-hero-search-input-wrap input::placeholder {
     color: #8f9a93;
-    font-size: 10px;
+    font-size: 9.5px;
   }
   .marketplace-main-hero .marketplace-hero-search-form > div:nth-child(2) {
     border: 0;
@@ -1414,26 +1416,26 @@ main:has(.metal-marketplace-page) + .footer-main {
   .marketplace-main-hero .marketplace-hero-search-form > div:nth-child(2) > button:first-child { display: none; }
   .marketplace-main-hero .marketplace-book-pickup-btn {
     min-height: 30px;
-    padding: 6px 10px;
-    font-size: 10px;
+    padding: 5px 10px;
+    font-size: 9.5px;
     font-weight: 600;
     border-radius: 7px;
   }
   .marketplace-mobile-hero-person {
     position: absolute;
     bottom: 0;
-    left: -40px;
+    left: -35px;
     z-index: 5;
-    height: 192px;
+    height: 164px;
     width: auto;
     max-width: none;
   }
   .marketplace-mobile-hero-appliances {
     position: absolute;
-    bottom: -4px;
-    right: -22px;
+    bottom: 0;
+    right: -20px;
     z-index: 5;
-    height: 192px;
+    height: 164px;
     width: auto;
     max-width: none;
   }
