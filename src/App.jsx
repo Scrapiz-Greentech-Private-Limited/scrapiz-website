@@ -16,6 +16,18 @@ const PrivacyPolicy = lazy(() => import('./pages/PrivacyPolicy'));
 const TermsAndConditions = lazy(() => import('./pages/TermsAndConditions'));
 const RequestAccountDeletion = lazy(() => import('./pages/RequestAccountDeletion'));
 const Partners = lazy(() => import('./pages/Partners'));
+const Marketplace = lazy(() => import('./pages/Marketplace'));
+const MarketplaceSearchResults = lazy(() => import('./pages/MarketplaceSearchResults'));
+const ElectronicsMarketplace = lazy(() => import('./pages/ElectronicsMarketplace'));
+const HouseholdMarketplace = lazy(() => import('./pages/HouseholdMarketplace'));
+const VehicleMarketplace = lazy(() => import('./pages/VehicleMarketplace'));
+const MetalMarketplace = lazy(() => import('./pages/MetalMarketplace'));
+const MarketplaceProductDetail = lazy(() => import('./pages/MarketplaceProductDetail'));
+const MarketplaceCheckout = lazy(() => import('./pages/MarketplaceCheckout'));
+const AccountDashboard = lazy(() => import('./pages/AccountDashboard'));
+const LivePickupTracking = lazy(() => import('./pages/LivePickupTracking'));
+  const PickupCompletionReceipt = lazy(() => import('./pages/PickupCompletionReceipt'));
+  const PickupExperienceFeedback = lazy(() => import('./pages/PickupExperienceFeedback'));
 
 // Service Pages — single dynamic page
 const ServicePage = lazy(() => import('./pages/ServicePage'));
@@ -99,12 +111,28 @@ function App() {
           <Route path="/services" element={<Layout><Services /></Layout>} />
           <Route path="/contact" element={<Layout><Contact /></Layout>} />
           <Route path="/scrapiz-partners" element={<Layout><Partners /></Layout>} />
+          <Route path="/marketplace" element={<Layout><Marketplace /></Layout>} />
+          <Route path="/marketplace/search" element={<Layout><MarketplaceSearchResults /></Layout>} />
+          <Route path="/marketplace/household" element={<Layout><HouseholdMarketplace /></Layout>} />
+          <Route path="/marketplace/electronics" element={<Layout><ElectronicsMarketplace /></Layout>} />
+          <Route path="/marketplace/vehicles" element={<Layout><VehicleMarketplace /></Layout>} />
+          <Route path="/marketplace/metals" element={<Layout><MetalMarketplace /></Layout>} />
+          <Route path="/marketplace/checkout/:step" element={<Layout><MarketplaceCheckout /></Layout>} />
+          <Route path="/my-account/pickups/:orderId/tracking" element={<Layout><LivePickupTracking /></Layout>} />
+            <Route path="/my-account/pickups/:orderId/receipt" element={<Layout><PickupCompletionReceipt /></Layout>} />
+            <Route path="/my-account/pickups/:orderId/feedback" element={<Layout><PickupExperienceFeedback /></Layout>} />
+          <Route path="/my-account/:tab?" element={<Layout><AccountDashboard /></Layout>} />
+          <Route path="/marketplace/:category/:productSlug" element={<Layout><MarketplaceProductDetail /></Layout>} />
           <Route path="/blog" element={<Layout><Blog /></Layout>} />
           <Route path="/blog/:slug" element={<Layout><BlogPost /></Layout>} />
           <Route path="/locations" element={<Layout><Locations /></Layout>} />
           <Route path="/privacy-policy" element={<Layout><PrivacyPolicy /></Layout>} />
           <Route path="/terms-and-conditions" element={<Layout><TermsAndConditions /></Layout>} />
           <Route path="/request-account-deletion" element={<Layout><RequestAccountDeletion /></Layout>} />
+          <Route path="/delete-account" element={<Layout><RequestAccountDeletion /></Layout>} />
+          <Route path="/partner-delete-account" element={<Layout><RequestAccountDeletion /></Layout>} />
+          <Route path="/partner/delete-account" element={<Layout><RequestAccountDeletion /></Layout>} />
+          <Route path="/partners/delete-account" element={<Layout><RequestAccountDeletion /></Layout>} />
 
           {/* Service Routes — single dynamic route */}
           <Route path="/services/:serviceSlug" element={<Layout><ServicePage /></Layout>} />

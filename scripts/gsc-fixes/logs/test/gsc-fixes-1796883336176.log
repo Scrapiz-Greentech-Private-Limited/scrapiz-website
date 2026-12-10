@@ -1,0 +1,11 @@
+{"timestamp":"2026-12-10T06:15:36.177Z","level":"INFO","message":"Logger initialized","sessionId":1796883336176}
+{"timestamp":"2026-12-10T06:15:36.180Z","level":"INFO","message":"Backup directory initialized","sessionId":1796883336176}
+{"timestamp":"2026-12-10T06:15:36.187Z","level":"INFO","message":"Cleaning sitemap: removing 1 URLs","sessionId":1796883336176}
+{"timestamp":"2026-12-10T06:15:36.193Z","level":"INFO","message":"Parsing sitemap XML","sessionId":1796883336176}
+{"timestamp":"2026-12-10T06:15:36.192Z","level":"INFO","message":"Created backup: C:\\Users\\amjad\\OneDrive\\Desktop\\scrapiz_website\\Scrapiz-Website-Latest\\scripts\\gsc-fixes\\backups\\sitemap.test.xml.backup.1796883336188","sessionId":1796883336176}
+{"timestamp":"2026-12-10T06:15:36.270Z","level":"INFO","message":"Sitemap parsed successfully","sessionId":1796883336176}
+{"timestamp":"2026-12-10T06:15:36.270Z","level":"INFO","message":"Generating sitemap for 2 pages","sessionId":1796883336176}
+{"timestamp":"2026-12-10T06:15:36.271Z","level":"INFO","message":"Sitemap generated successfully","sessionId":1796883336176}
+{"timestamp":"2026-12-10T06:15:36.273Z","level":"INFO","message":"Sitemap cleaned: removed 1 URLs","sessionId":1796883336176}
+{"timestamp":"2026-12-10T06:15:36.275Z","level":"INFO","message":"Parsing sitemap XML","sessionId":1796883336176}
+{"timestamp":"2026-12-10T06:15:36.296Z","level":"INFO","message":"Sitemap parsed successfully","sessionId":1796883336176}

@@ -1,0 +1,6 @@
+{"timestamp":"2026-12-10T06:15:37.024Z","level":"INFO","message":"Logger initialized","sessionId":1796883337020}
+{"timestamp":"2026-12-10T06:15:37.037Z","level":"INFO","message":"Backup directory initialized","sessionId":1796883337020}
+{"timestamp":"2026-12-10T06:15:37.045Z","level":"INFO","message":"Validating sitemap structure","sessionId":1796883337020}
+{"timestamp":"2026-12-10T06:15:37.045Z","level":"INFO","message":"Parsing sitemap XML","sessionId":1796883337020}
+{"timestamp":"2026-12-10T06:15:37.051Z","level":"INFO","message":"Sitemap parsed successfully","sessionId":1796883337020}
+{"timestamp":"2026-12-10T06:15:37.057Z","level":"INFO","message":"Structure validation complete: valid","sessionId":1796883337020}

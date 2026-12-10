@@ -1,4 +1,5 @@
 import { Helmet } from "react-helmet";
+import { Link } from "react-router-dom";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
 import partnerOne from "../assets/partner_1.png";
 import partnerTwo from "../assets/partner_2.png";
@@ -109,6 +110,9 @@ export default function Partners() {
 
                 <p className="mt-5 text-center text-base font-medium text-white/90">
                   Join Scrapiz to change your life.
+                </p>
+                <p className="mt-3 text-center text-xs text-white/70">
+                  Existing partner? Looking to manage or close your account? Visit our <Link to="/partner/delete-account" className="underline hover:text-white font-semibold">Partner Account Deletion Portal</Link> or email <a href="mailto:organization@scrapiz.in" className="underline hover:text-white font-semibold">organization@scrapiz.in</a>.
                 </p>
               </div>
             </div>

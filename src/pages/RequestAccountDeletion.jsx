@@ -1,166 +1,203 @@
 import { Helmet } from 'react-helmet';
+import { Mail, Shield, Clock, FileText, CheckCircle2, AlertCircle } from 'lucide-react';
 
 export default function RequestAccountDeletion() {
   return (
     <>
       <Helmet>
-        <title>Request Account Deletion - Scrapiz</title>
-        <meta name="description" content="Request deletion of your Scrapiz account and personal data. Learn how to permanently delete your account through the app or by contacting us." />
-        <link rel="canonical" href="https://www.scrapiz.in/request-account-deletion" />
+        <title>Account Deletion Policy - Scrapiz</title>
+        <meta
+          name="description"
+          content="Request permanent deletion of your Scrapiz partner, vendor, or user account under GDPR laws. Contact support@scrapiz.in or organization@scrapiz.in."
+        />
+        <link rel="canonical" href="https://www.scrapiz.in/delete-account" />
       </Helmet>
-      <div className="bg-gray-50 pt-24 pb-12">
-      <div className="container mx-auto px-4">
-        <div className="max-w-4xl mx-auto">
-          <div className="text-center mb-8">
-            <h1 className="text-2xl sm:text-3xl font-poppins font-bold text-gray-900">Account Deletion</h1>
-            <p className="mt-2 text-gray-600 max-w-2xl mx-auto">
-              You can permanently delete your Scrapiz account and associated personal data. Choose the method that works best for you.
+
+      <div className="bg-gray-50 min-h-screen pt-28 pb-16">
+        <div className="container mx-auto px-4 max-w-3xl">
+          
+          {/* Header */}
+          <div className="text-center mb-10">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-green-100 text-green-800 text-xs font-semibold mb-3">
+              <Shield className="w-3.5 h-3.5" />
+              <span>GDPR Article 17 Compliant</span>
+            </div>
+            <h1 className="text-3xl sm:text-4xl font-bold text-gray-900 font-league">
+              Account Deletion Request
+            </h1>
+            <p className="mt-3 text-base text-gray-600 max-w-xl mx-auto">
+              In accordance with GDPR data protection laws, you can request the permanent deletion of your Scrapiz account and associated personal data.
             </p>
           </div>
 
           <div className="space-y-6">
-            {/* Mobile App Users - Preferred Method */}
-            <div className="bg-gradient-to-r from-green-50 to-green-100 p-6 rounded-lg border-2 border-green-300">
-              <div className="flex items-start">
-                <div className="flex-shrink-0">
-                  <svg className="h-6 w-6 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
-                  </svg>
-                </div>
-                <div className="ml-3 flex-1">
-                  <h3 className="text-lg font-semibold text-gray-800">
-                    <span className="bg-green-600 text-white text-xs px-2 py-1 rounded-full mr-2">RECOMMENDED</span>
-                    Delete via Mobile App
-                  </h3>
-                  <p className="mt-2 text-gray-700">
-                    If you're using the Scrapiz mobile app, you can delete your account directly from within the app:
-                  </p>
-                  <ol className="mt-3 list-decimal list-inside text-gray-700 space-y-2 ml-2">
-                    <li>Open the Scrapiz mobile app</li>
-                    <li>Go to <strong>Profile</strong> section</li>
-                    <li>Tap on <strong>Delete Account</strong></li>
-                    <li>Select your reason for leaving (optional feedback)</li>
-                    <li>Tap <strong>Submit Feedback</strong> to confirm deletion</li>
-                  </ol>
-                  <div className="mt-3 p-3 bg-white rounded border border-green-200">
-                    <p className="text-sm text-gray-600">
-                      <strong>Note:</strong> This is the fastest and most convenient method for app users. Your deletion request will be processed immediately.
+
+            {/* How to Request Deletion via Email */}
+            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-gray-200 shadow-sm">
+              <h2 className="text-xl font-bold text-gray-900 mb-2 flex items-center gap-2">
+                <Mail className="w-5 h-5 text-green-600" />
+                How to Request Account Deletion
+              </h2>
+              <p className="text-sm text-gray-600 mb-6">
+                Account deletion is handled directly by our compliance team via email verification. Please send an email from your registered email address to the designated address below:
+              </p>
+
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                
+                {/* Vendors / Partners */}
+                <div className="p-5 rounded-xl border-2 border-green-200 bg-green-50/50 flex flex-col justify-between">
+                  <div>
+                    <span className="text-xs font-bold uppercase tracking-wider text-green-800 block mb-1">
+                      For Vendors &amp; Partners
+                    </span>
+                    <h3 className="font-semibold text-gray-900 text-base mb-2">
+                      Partner Account Deletion
+                    </h3>
+                    <p className="text-xs text-gray-600 mb-4 leading-relaxed">
+                      If you created an account as a pickup partner, scrap dealer, or vendor, please email our organization team:
                     </p>
+                    <div className="bg-white p-3 rounded-lg border border-green-200 mb-4 text-xs space-y-1">
+                      <p><strong>To:</strong> <a href="mailto:organization@scrapiz.in" className="text-green-700 underline font-medium">organization@scrapiz.in</a></p>
+                      <p><strong>Subject:</strong> Partner Account Deletion Request</p>
+                      <p className="text-gray-500 pt-1 text-[11px]">Include: Business name, registered phone number, and partner ID.</p>
+                    </div>
                   </div>
+                  <a
+                    href="mailto:organization@scrapiz.in?subject=Partner%20Account%20Deletion%20Request&body=Hello%20Scrapiz%20Team,%0A%0AI%20would%20like%20to%20request%20the%20deletion%20of%20my%20partner%20account.%0A%0ABusiness/Partner%20Name:%20%0ARegistered%20Phone:%20%0ARegistered%20Email:%20%0APartner%20ID%20(if%20any):%20"
+                    className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-green-600 hover:bg-green-700 text-white font-medium text-xs transition"
+                  >
+                    <Mail className="w-4 h-4" />
+                    <span>Email organization@scrapiz.in</span>
+                  </a>
                 </div>
+
+                {/* Regular Users / Customers */}
+                <div className="p-5 rounded-xl border border-gray-200 bg-gray-50 flex flex-col justify-between">
+                  <div>
+                    <span className="text-xs font-bold uppercase tracking-wider text-gray-600 block mb-1">
+                      For Users &amp; Customers
+                    </span>
+                    <h3 className="font-semibold text-gray-900 text-base mb-2">
+                      User Account Deletion
+                    </h3>
+                    <p className="text-xs text-gray-600 mb-4 leading-relaxed">
+                      If you registered as a customer to sell scrap or book pickups, please email our support team:
+                    </p>
+                    <div className="bg-white p-3 rounded-lg border border-gray-200 mb-4 text-xs space-y-1">
+                      <p><strong>To:</strong> <a href="mailto:support@scrapiz.in" className="text-green-700 underline font-medium">support@scrapiz.in</a></p>
+                      <p><strong>Subject:</strong> User Account Deletion Request</p>
+                      <p className="text-gray-500 pt-1 text-[11px]">Include: Full name and registered mobile phone number.</p>
+                    </div>
+                  </div>
+                  <a
+                    href="mailto:support@scrapiz.in?subject=User%20Account%20Deletion%20Request&body=Hello%20Scrapiz%20Team,%0A%0AI%20would%20like%20to%20request%20the%20deletion%20of%20my%20Scrapiz%20account.%0A%0AFull%20Name:%20%0ARegistered%20Phone:%20%0ARegistered%20Email:%20"
+                    className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-gray-800 hover:bg-gray-900 text-white font-medium text-xs transition"
+                  >
+                    <Mail className="w-4 h-4" />
+                    <span>Email support@scrapiz.in</span>
+                  </a>
+                </div>
+
               </div>
             </div>
 
-            {/* Alternative Method - Email/Phone */}
-            <div className="bg-white p-6 rounded-lg shadow border border-gray-200">
-              <div className="flex items-start">
-                <div className="flex-shrink-0">
-                  <svg className="h-6 w-6 text-gray-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-                  </svg>
-                </div>
-                <div className="ml-3 flex-1">
-                  <h3 className="text-lg font-semibold text-gray-800">Alternative: Contact Support</h3>
-                  <p className="mt-2 text-gray-700">
-                    If you don't have access to the mobile app or prefer to contact us directly:
-                  </p>
-                  <ol className="mt-3 list-decimal list-inside text-gray-700 space-y-2 ml-2">
-                    <li>Send an email to <a className="text-green-600 underline font-medium" href="mailto:support@scrapiz.in">support@scrapiz.in</a> with the subject line "Account Deletion Request"</li>
-                    <li>Include your registered email address, phone number, and full name</li>
-                    <li>We will send you a confirmation email for verification</li>
-                    <li>Once verified, your account deletion will be processed</li>
-                  </ol>
-                  <p className="mt-3 text-gray-700">
-                    Or call us at <a className="text-green-600 underline font-medium" href="tel:+918828700630">+91 8828700630</a> during business hours.
-                  </p>
-                </div>
-              </div>
-            </div>
+            {/* What Gets Deleted vs Retained */}
+            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-gray-200 shadow-sm space-y-5">
+              <h2 className="text-xl font-bold text-gray-900 flex items-center gap-2">
+                <FileText className="w-5 h-5 text-green-600" />
+                Data Deletion &amp; Retention Policy
+              </h2>
+              <p className="text-sm text-gray-600 leading-relaxed">
+                Under GDPR principles, we respect your right to erasure. When your account is deleted, your personal data is permanently removed, subject to statutory legal and operational record-keeping exceptions.
+              </p>
 
-            {/* What Gets Deleted */}
-            <div className="bg-white p-6 rounded-lg shadow">
-              <h3 className="text-lg font-semibold text-gray-800">What Data Will Be Deleted</h3>
-              <div className="mt-3 text-gray-600 space-y-3">
-                <div>
-                  <h4 className="font-semibold text-gray-800 mb-1">Data That Will Be Deleted:</h4>
-                  <ul className="list-disc list-inside space-y-1 ml-2">
-                    <li>Personal profile information (name, email, phone number)</li>
-                    <li>Account settings and preferences</li>
-                    <li>Uploaded content and images tied to your account</li>
-                    <li>Pickup history and transaction details</li>
-                    <li>Any personal identifiers associated with your account</li>
+              <div className="space-y-4">
+                <div className="p-4 rounded-xl bg-green-50 border border-green-200">
+                  <h3 className="font-semibold text-green-900 text-sm flex items-center gap-2 mb-2">
+                    <CheckCircle2 className="w-4 h-4 text-green-600" />
+                    Records That Are Permanently Deleted
+                  </h3>
+                  <ul className="text-xs text-gray-700 space-y-1.5 list-disc list-inside">
+                    <li>Personal profile data (name, email address, mobile number)</li>
+                    <li>Account authentication credentials and login tokens</li>
+                    <li>KYC and identity documents uploaded by users or vendors</li>
+                    <li>Saved pickup addresses and location coordinates</li>
+                    <li>Marketing subscriptions, notification tokens, and device identifiers</li>
                   </ul>
                 </div>
-                <div>
-                  <h4 className="font-semibold text-gray-800 mb-1">Data That May Be Retained:</h4>
-                  <ul className="list-disc list-inside space-y-1 ml-2">
-                    <li>Aggregated or anonymized usage data for analytics</li>
-                    <li>Transactional records required for legal or regulatory compliance</li>
-                    <li>Data that cannot be removed for technical or legal reasons</li>
+
+                <div className="p-4 rounded-xl bg-amber-50 border border-amber-200">
+                  <h3 className="font-semibold text-amber-900 text-sm flex items-center gap-2 mb-2">
+                    <AlertCircle className="w-4 h-4 text-amber-600" />
+                    Statutory Exceptions Retained (Not Deleted)
+                  </h3>
+                  <ul className="text-xs text-gray-700 space-y-2 list-disc list-inside">
+                    <li>
+                      <strong>Transactional Records:</strong> Financial entries, invoices, GST documentation, and payout records are legally retained to comply with taxation, accounting, and statutory requirements.
+                    </li>
+                    <li>
+                      <strong>Assignments Done by Vendor:</strong> Completed pickup logs, manifests, and fulfillment history executed by vendors are retained for operational verification, platform audit, and dispute resolution. Personal contact details are decoupled from assignment records.
+                    </li>
                   </ul>
                 </div>
               </div>
             </div>
 
             {/* Timeline */}
-            <div className="bg-white p-6 rounded-lg shadow">
-              <h3 className="text-lg font-semibold text-gray-800">Deletion Timeline</h3>
-              <div className="mt-3 text-gray-600">
-                <ul className="list-disc list-inside space-y-2 ml-2">
-                  <li><strong>In-App Deletion:</strong> Processing begins immediately, complete deletion within <span className="font-medium text-gray-800">7-30 days</span></li>
-                  <li><strong>Email/Phone Request:</strong> We'll respond within <span className="font-medium text-gray-800">7 days</span>, complete deletion within <span className="font-medium text-gray-800">30 days</span></li>
-                  <li>Timeline may vary based on backup cycles, third-party integrations, and legal requirements</li>
-                  <li>You'll receive confirmation once the deletion process is complete</li>
-                </ul>
+            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-gray-200 shadow-sm">
+              <div className="flex items-start gap-3">
+                <div className="p-2.5 rounded-xl bg-blue-100 text-blue-700 shrink-0">
+                  <Clock className="w-5 h-5" />
+                </div>
+                <div>
+                  <h2 className="text-lg font-bold text-gray-900">
+                    Fulfillment Timeline: Up to 10 Business Days
+                  </h2>
+                  <p className="mt-1 text-sm text-gray-600 leading-relaxed">
+                    The deletion request and fulfillment process takes <strong>up to 10 business days</strong>. During this period, our team verifies the authenticity of the request, confirms no active pickups or pending financial settlements exist, and systematically purges your personal records from our databases.
+                  </p>
+                  <p className="mt-2 text-xs text-gray-500">
+                    You will receive a confirmation email once the deletion process is finalized.
+                  </p>
+                </div>
               </div>
             </div>
 
-            {/* Important Notice */}
-            <div className="bg-red-50 p-6 rounded-lg border border-red-200">
-              <h3 className="text-lg font-semibold text-gray-800 mb-2">⚠️ Important Notice</h3>
-              <p className="text-gray-700 mb-3">
-                <strong className="text-red-600">This process is permanent and cannot be undone.</strong> Once your account 
-                is deleted, you will lose access to:
+            {/* Inquiries & Support */}
+            <div className="bg-white rounded-2xl p-6 sm:p-8 border border-gray-200 shadow-sm text-center">
+              <h2 className="text-lg font-bold text-gray-900 mb-2">
+                Further Inquiries
+              </h2>
+              <p className="text-sm text-gray-600 mb-4 max-w-md mx-auto">
+                If you have questions regarding your data privacy, ongoing requests, or need assistance, contact us:
               </p>
-              <ul className="list-disc list-inside text-gray-700 space-y-1 ml-2">
-                <li>All your account data</li>
-                <li>Saved addresses and preferences</li>
-                <li>Any pending pickups or active requests</li>
-                <li>Account benefits and promotional offers</li>
-              </ul>
-              <p className="text-gray-700 mt-3">
-                If you have any questions or concerns before proceeding, please contact our support team.
-              </p>
+              <div className="flex flex-wrap items-center justify-center gap-4 text-sm">
+                <a
+                  href="mailto:support@scrapiz.in"
+                  className="text-green-600 hover:underline font-semibold"
+                >
+                  support@scrapiz.in
+                </a>
+                <span className="text-gray-300">•</span>
+                <a
+                  href="mailto:organization@scrapiz.in"
+                  className="text-green-600 hover:underline font-semibold"
+                >
+                  organization@scrapiz.in
+                </a>
+                <span className="text-gray-300">•</span>
+                <a
+                  href="tel:+918828700630"
+                  className="text-gray-700 hover:text-gray-900 font-medium"
+                >
+                  +91 8828700630
+                </a>
+              </div>
             </div>
 
-            {/* Contact Support */}
-            <div className="bg-white p-6 rounded-lg shadow text-center">
-              <h3 className="text-lg font-semibold text-gray-800 mb-3">Need Help?</h3>
-              <p className="text-gray-600 mb-4">
-                Our support team is available to assist you with the account deletion process or answer any questions.
-              </p>
-              <div className="space-y-2 text-gray-600">
-                <p>
-                  <strong>Email:</strong> <a className="text-green-600 underline" href="mailto:support@scrapiz.in">support@scrapiz.in</a>
-                </p>
-                <p>
-                  <strong>Phone:</strong> <a className="text-green-600 underline" href="tel:+918828700630">+91 8828700630</a>
-                </p>
-                <p className="text-sm text-gray-500 mt-3">
-                  Business Hours: Monday - Saturday, 9:00 AM - 6:00 PM IST
-                </p>
-              </div>
-              <a 
-                href="mailto:support@scrapiz.in?subject=Account%20Deletion%20Request"
-                className="mt-4 inline-block px-6 py-3 bg-green-600 text-white font-medium rounded-md hover:bg-green-700 transition-colors"
-              >
-                Send Deletion Request Email
-              </a>
-            </div>
           </div>
         </div>
       </div>
-    </div>
     </>
   );
 }

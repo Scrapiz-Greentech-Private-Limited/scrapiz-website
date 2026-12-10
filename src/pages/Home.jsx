@@ -4,6 +4,7 @@ import Navbar from '../components/Header';
 import Hero from '../components/HeroSection';
 
 // Lazy-load below-the-fold sections to reduce initial JS payload
+const MarketplaceBanner = lazy(() => import('../components/MarketplaceBanner'));
 const SnapSection = lazy(() => import('../components/SnapSection'));
 const WhyUS = lazy(() => import('../components/WhyChooseSection'));
 const Services = lazy(() => import('../components/ServicesSection'));
@@ -39,6 +40,7 @@ const Home = () => {
         <Navbar />
         <Hero />
         <Suspense fallback={<div className="min-h-[200px]" />}>
+          <MarketplaceBanner />
           <SnapSection />
           <Services />
           <HowItWorks />

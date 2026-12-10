@@ -15,6 +15,7 @@
     <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
     <link rel="dns-prefetch" href="https://wa.me" />
     <link rel="dns-prefetch" href="https://horizons-cdn.hostinger.com" />
+    <link rel="dns-prefetch" href="https://salesiq.zohopublic.in" />
     
     <!-- Preload critical fonts for above-the-fold content -->
     <!-- Poppins 700 (Bold) - Used for main headings above the fold -->
@@ -48,14 +49,14 @@
     <!-- Using &text parameter for subsetting would require per-page optimization -->
     <!-- display=swap ensures text is visible immediately with fallback fonts -->
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&family=League+Spartan:wght@400;600;700;800;900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&family=League+Spartan:wght@400;600;700;800;900&family=Playfair+Display:wght@600;700;800&display=swap"
       rel="stylesheet"
       media="print"
       onload="this.media='all'"
     />
     <noscript>
       <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&family=League+Spartan:wght@400;600;700;800;900&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&family=League+Spartan:wght@400;600;700;800;900&family=Playfair+Display:wght@600;700;800&display=swap"
         rel="stylesheet"
       />
     </noscript>
@@ -80,7 +81,7 @@
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
     
-    <!-- Load Google Tag Manager after page is fully loaded + 3s delay -->
-    
+    <!-- Zoho SalesIQ Chatbot Widget -->
+    <script>window.$zoho=window.$zoho || {};$zoho.salesiq=$zoho.salesiq||{ready:function(){}}</script><script id="zsiqscript" src="https://salesiq.zohopublic.in/widget?wc=siq7df9a84391784fbef2b8b498ae34a86d942b6cc2fe496ce78a1d35fa14f562e3dcb0335aea12b1004f0666700d2e97ce" defer></script>
   </body>
 </html>

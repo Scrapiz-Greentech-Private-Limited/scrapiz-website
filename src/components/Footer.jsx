@@ -23,7 +23,7 @@ const Footer = () => {
             </div>
 
             <p className="footer-tagline">
-              Mumbai's leading online scrap selling platform. We make recycling easy, profitable, and environmentally responsible.
+              Mumbai's leading online scrap selling platform. We make scrap pickup easy, profitable, and environmentally responsible.
             </p>
 
             <div className="footer-contact-info">
@@ -135,6 +135,7 @@ const Footer = () => {
           <div className="footer-bottom-links">
             <Link to="/privacy-policy">Privacy Policy</Link>
             <Link to="/terms-and-conditions">Terms & Conditions</Link>
+            <Link to="/delete-account">Delete Account</Link>
           </div>
         </div>
       </div>
@@ -143,3 +144,4 @@ const Footer = () => {
 };
 
 export default Footer;
+

@@ -90,6 +90,15 @@ const staticRoutes = [
 export default defineConfig({
 
   base: '/',  
+  server: {
+    proxy: {
+      '/api': {
+        target: 'https://api.scrapiz.in',
+        changeOrigin: true,
+        secure: true,
+      },
+    },
+  },
   plugins: [
     react(), 
     markdown({ 

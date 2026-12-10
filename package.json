@@ -80,7 +80,8 @@
     "vite-plugin-markdown": "^2.2.0",
     "vite-plugin-sitemap": "^0.8.2",
     "web-vitals": "^5.1.0",
-    "xml2js": "^0.6.2"
+    "xml2js": "^0.6.2",
+    "zustand": "^5.1.0"
   },
   "devDependencies": {
     "@babel/generator": "^7.27.0",

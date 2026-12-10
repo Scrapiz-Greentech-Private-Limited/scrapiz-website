@@ -1,0 +1,6 @@
+{"timestamp":"2026-12-10T06:15:20.176Z","level":"INFO","message":"Logger initialized","sessionId":1796883320175}
+{"timestamp":"2026-12-10T06:15:20.187Z","level":"INFO","message":"Backup directory initialized","sessionId":1796883320175}
+{"timestamp":"2026-12-10T06:15:20.200Z","level":"INFO","message":"Parsing robots.txt file","sessionId":1796883320175}
+{"timestamp":"2026-12-10T06:15:20.221Z","level":"INFO","message":"Robots.txt parsed successfully","sessionId":1796883320175,"data":{"userAgents":1,"sitemaps":0}}
+{"timestamp":"2026-12-10T06:15:20.222Z","level":"INFO","message":"Parsing robots.txt file","sessionId":1796883320175}
+{"timestamp":"2026-12-10T06:15:20.226Z","level":"INFO","message":"Robots.txt parsed successfully","sessionId":1796883320175,"data":{"userAgents":1,"sitemaps":0}}
