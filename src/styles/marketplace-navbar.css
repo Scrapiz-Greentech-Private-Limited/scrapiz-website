@@ -1,0 +1,96 @@
+.marketplace-desktop-header{position:fixed;top:14px;left:50%;z-index:50;width:min(1320px,calc(100vw - 36px));transform:translateX(-50%)}.marketplace-desktop-nav{min-height:62px;display:flex;align-items:center;justify-content:space-between;gap:17px;padding:8px 14px 8px 24px;border:1px solid #edf0ec;border-radius:999px;background:#fff;box-shadow:0 5px 24px #0f301b1a}.marketplace-nav-group{display:flex;align-items:center;gap:clamp(10px,1.5vw,22px);white-space:nowrap}.marketplace-nav-group-right{margin-left:auto}.marketplace-nav-link{position:relative;display:inline-flex;align-items:center;min-height:36px;color:#33413a;font-size:clamp(11px,.95vw,14px);font-weight:550;text-decoration:none;transition:color .18s ease}.marketplace-nav-link:hover,.marketplace-nav-link.is-active{color:#08733e}.marketplace-nav-link.is-active:after{position:absolute;right:0;bottom:-7px;left:0;height:2px;border-radius:3px;background:#13804c;content:""}.marketplace-navbar-logo{flex:none;padding:0;border:0;background:transparent;color:#167647;font-family:"League Spartan",Inter,Arial,sans-serif;font-size:30px;font-weight:850;letter-spacing:-1.7px;line-height:1;cursor:pointer}.marketplace-nav-actions,.marketplace-mobile-actions{display:flex;flex:none;align-items:center;gap:9px}.marketplace-basket-button{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:36px;padding:0 11px;border:1px solid #d6e2d9;border-radius:999px;background:#fff;color:#145b3a;font-size:11px;font-weight:650;white-space:nowrap;cursor:pointer}.marketplace-basket-button:hover{background:#f1f7f1}.marketplace-account-avatar{width:37px;height:37px;display:grid;flex:none;place-items:center;overflow:hidden;padding:0;border:1px solid #d5e2d7;border-radius:50%;background:#e8f1e7;color:#145b3a;font-size:12px;font-weight:750;cursor:pointer}.marketplace-account-avatar img{width:100%;height:100%;object-fit:cover}.marketplace-login-button{min-height:36px;padding:0 16px;border:1px solid #167647;border-radius:999px;background:#fff;color:#12663e;font-size:12px;font-weight:700;cursor:pointer;white-space:nowrap;transition:background .18s ease,color .18s ease}.marketplace-login-button:hover{background:#167647;color:#fff}.marketplace-mobile-header{box-shadow:0 1px 8px #142d1e14}.marketplace-mobile-nav{height:51px}.marketplace-mobile-nav>button:first-child{font-size:21px}.marketplace-mobile-actions{gap:5px}.marketplace-mobile-search{width:32px;height:34px;display:grid;place-items:center;border:0;background:transparent;color:#3d4b42}.marketplace-mobile-actions .marketplace-basket-button{width:36px;min-height:34px;padding:0;border-radius:9px}.marketplace-mobile-actions .marketplace-account-avatar{width:34px;height:34px}.marketplace-mobile-actions .marketplace-login-button{min-height:33px;padding:0 12px;font-size:11px}.marketplace-mobile-category-nav{height:38px;display:flex;align-items:center;gap:20px;overflow-x:auto;padding:0 13px;border-top:1px solid #eef0ed;scrollbar-width:none;white-space:nowrap}.marketplace-mobile-category-nav::-webkit-scrollbar{display:none}.marketplace-mobile-category-nav .marketplace-nav-link{min-height:36px;font-size:11px}.marketplace-mobile-category-nav .marketplace-nav-link.is-active:after{bottom:0}
+@media(max-width:1100px) and (min-width:768px){.marketplace-desktop-header{width:calc(100vw - 20px)}.marketplace-desktop-nav{gap:10px;padding:7px 10px 7px 14px}.marketplace-nav-group{gap:10px}.marketplace-navbar-logo{font-size:25px}.marketplace-nav-link{font-size:10px}.marketplace-nav-actions{gap:6px}.marketplace-basket-button{padding:0 8px;font-size:10px}}
+@media(max-width:767px){.marketplace-desktop-header{display:none}.mobile-site-header:has(.marketplace-mobile-nav){height:89px}.marketplace-landing-page .marketplace-main-hero{padding-top:117px!important}.household-marketplace-page>div:first-child,.vehicle-marketplace-page>div:first-child,.metal-marketplace-page>div:first-child,.electronics-marketplace-page>div:first-child{padding-top:89px!important}}
+@media (max-width: 767px) {
+  .mobile-site-header:has(.marketplace-mobile-nav) {
+    height: 51px;
+    overflow: visible;
+  }
+
+  .marketplace-mobile-nav {
+    height: 51px;
+    justify-content: space-between;
+    padding: 0 12px;
+  }
+
+  .marketplace-mobile-menu-toggle {
+    width: 32px;
+    height: 34px;
+    display: grid;
+    flex: none;
+    place-items: center;
+    padding: 0;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    color: #145b3a;
+  }
+
+  .marketplace-mobile-menu-toggle:focus-visible {
+    outline: 2px solid #0b7a3b;
+    outline-offset: 2px;
+  }
+
+  .marketplace-mobile-menu {
+    position: absolute;
+    top: 51px;
+    right: 0;
+    left: 0;
+    display: flex;
+    max-height: 0;
+    flex-direction: column;
+    overflow: hidden;
+    padding: 0 18px;
+    border-top: 0 solid #edf0ed;
+    background: #fff;
+    box-shadow: 0 12px 18px #142d1e18;
+    opacity: 0;
+    pointer-events: none;
+    transition: max-height .22s ease, opacity .18s ease, padding .22s ease;
+  }
+
+  .marketplace-mobile-menu.is-open {
+    max-height: 390px;
+    padding: 8px 18px 14px;
+    border-top-width: 1px;
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .marketplace-mobile-menu .marketplace-nav-link,
+  .marketplace-mobile-menu-main {
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #f0f2ef;
+    color: #283a30;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .marketplace-mobile-menu .marketplace-nav-link.is-active {
+    color: #08733e;
+  }
+
+  .marketplace-mobile-menu .marketplace-nav-link.is-active:after {
+    display: none;
+  }
+
+  .marketplace-mobile-menu-main {
+    gap: 8px;
+    border-bottom: 0;
+    color: #08733e;
+  }
+
+  .marketplace-landing-page .marketplace-main-hero {
+    padding-top: 79px !important;
+  }
+
+  .household-marketplace-page > div:first-child,
+  .vehicle-marketplace-page > div:first-child,
+  .metal-marketplace-page > div:first-child,
+  .electronics-marketplace-page > div:first-child {
+    padding-top: 51px !important;
+  }
+}

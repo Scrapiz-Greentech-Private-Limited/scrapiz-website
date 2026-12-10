@@ -1,0 +1,4 @@
+{"timestamp":"2026-12-10T06:15:19.593Z","level":"INFO","message":"Logger initialized","sessionId":1796883319557}
+{"timestamp":"2026-12-10T06:15:19.635Z","level":"INFO","message":"Backup directory initialized","sessionId":1796883319557}
+{"timestamp":"2026-12-10T06:15:19.662Z","level":"INFO","message":"Parsing robots.txt file","sessionId":1796883319557}
+{"timestamp":"2026-12-10T06:15:19.692Z","level":"INFO","message":"Robots.txt parsed successfully","sessionId":1796883319557,"data":{"userAgents":2,"sitemaps":0}}

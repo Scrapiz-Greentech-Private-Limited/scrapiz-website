@@ -1,0 +1,500 @@
+{
+  "generatedAt": "2026-04-22T18:25:27.684Z",
+  "config": {
+    "inputDir": "C:\\Users\\ADMIN\\Scrapiz-Website-Latest\\public\\assets-optimized",
+    "outputDir": "C:\\Users\\ADMIN\\Scrapiz-Website-Latest\\public\\assets-optimized",
+    "quality": 85,
+    "formats": [
+      "webp"
+    ],
+    "breakpoints": [
+      320,
+      640,
+      768,
+      1024,
+      1280,
+      1920
+    ],
+    "minCompressionRatio": 0.6
+  },
+  "images": [
+    {
+      "original": "ac.png",
+      "originalSize": 523937,
+      "optimized": "\\ac.webp",
+      "optimizedSize": 16234,
+      "compressionRatio": 0.9690153587167922,
+      "responsive": [
+        {
+          "width": 320,
+          "path": "\\ac-320w.webp",
+          "size": 1876
+        },
+        {
+          "width": 640,
+          "path": "\\ac-640w.webp",
+          "size": 5056
+        },
+        {
+          "width": 768,
+          "path": "\\ac-768w.webp",
+          "size": 6468
+        },
+        {
+          "width": 1024,
+          "path": "\\ac-1024w.webp",
+          "size": 9548
+        },
+        {
+          "width": 1280,
+          "path": "\\ac-1280w.webp",
+          "size": 12696
+        }
+      ]
+    },
+    {
+      "original": "aluminium.png",
+      "originalSize": 1394701,
+      "optimized": "\\aluminium.webp",
+      "optimizedSize": 76986,
+      "compressionRatio": 0.9448010720577386,
+      "responsive": [
+        {
+          "width": 320,
+          "path": "\\aluminium-320w.webp",
+          "size": 11744
+        },
+        {
+          "width": 640,
+          "path": "\\aluminium-640w.webp",
+          "size": 37182
+        },
+        {
+          "width": 768,
+          "path": "\\aluminium-768w.webp",
+          "size": 49008
+        }
+      ]
+    },
+    {
+      "original": "Appliancescrap.png",
+      "originalSize": 3077101,
+      "optimized": "\\Appliancescrap.webp",
+      "optimizedSize": 315096,
+      "compressionRatio": 0.8975997212961161,
+      "responsive": [
+        {
+          "width": 320,
+          "path": "\\Appliancescrap-320w.webp",
+          "size": 19016
+        },
+        {
+          "width": 640,
+          "path": "\\Appliancescrap-640w.webp",
+          "size": 70240
+        },
+        {
+          "width": 768,
+          "path": "\\Appliancescrap-768w.webp",
+          "size": 97378
+        },
+        {
+          "width": 1024,
+          "path": "\\Appliancescrap-1024w.webp",
+          "size": 162774
+        },
+        {
+          "width": 1280,
+          "path": "\\Appliancescrap-1280w.webp",
+          "size": 235200
+        }
+      ]
+    },
+    {
+      "original": "brass.png",
+      "originalSize": 1582127,
+      "optimized": "\\brass.webp",
+      "optimizedSize": 124082,
+      "compressionRatio": 0.9215726676809131,
+      "responsive": [
+        {
+          "width": 320,
+          "path": "\\brass-320w.webp",
+          "size": 18110
+        },
+        {
+          "width": 640,
+          "path": "\\brass-640w.webp",
+          "size": 56490
+        },
+        {
+          "width": 768,
+          "path": "\\brass-768w.webp",
+          "size": 76294
+        }
+      ]
+    },
+    {
+      "original": "cardboard.png",
+      "originalSize": 3279595,
+      "optimized": "\\cardboard.webp",
+      "optimizedSize": 314860,
+      "compressionRatio": 0.9039942431916136,
+      "responsive": [
+        {
+          "width": 320,
+          "path": "\\cardboard-320w.webp",
+          "size": 22546
+        },
+        {
+          "width": 640,
+          "path": "\\cardboard-640w.webp",
+          "size": 80466
+        },
+        {
+          "width": 768,
+          "path": "\\cardboard-768w.webp",
+          "size": 111224
+        },
+        {
+          "width": 1024,
+          "path": "\\cardboard-1024w.webp",
+          "size": 177656
+        },
+        {
+          "width": 1280,
+          "path": "\\cardboard-1280w.webp",
+          "size": 244298
+        }
+      ]
+    },
+    {
+      "original": "copper.png",
+      "originalSize": 473924,
+      "optimized": "\\copper.webp",
+      "optimizedSize": 37976,
+      "compressionRatio": 0.9198690085330137,
+      "responsive": []
+    },
+    {
+      "original": "ewaste.jpg",
+      "originalSize": 487670,
+      "optimized": "\\ewaste.webp",
+      "optimizedSize": 235672,
+      "compressionRatio": 0.5167387782721923,
+      "responsive": [
+        {
+          "width": 320,
+          "path": "\\ewaste-320w.webp",
+          "size": 25762
+        },
+        {
+          "width": 640,
+          "path": "\\ewaste-640w.webp",
+          "size": 83428
+        },
+        {
+          "width": 768,
+          "path": "\\ewaste-768w.webp",
+          "size": 111584
+        },
+        {
+          "width": 1024,
+          "path": "\\ewaste-1024w.webp",
+          "size": 175832
+        }
+      ]
+    },
+    {
+      "original": "hardplastic.png",
+      "originalSize": 2390587,
+      "optimized": "\\hardplastic.webp",
+      "optimizedSize": 165058,
+      "compressionRatio": 0.9309550332198745,
+      "responsive": [
+        {
+          "width": 320,
+          "path": "\\hardplastic-320w.webp",
+          "size": 34160
+        },
+        {
+          "width": 640,
+          "path": "\\hardplastic-640w.webp",
+          "size": 92480
+        },
+        {
+          "width": 768,
+          "path": "\\hardplastic-768w.webp",
+          "size": 117160
+        }
+      ]
+    },
+    {
+      "original": "iron.png",
+      "originalSize": 2110155,
+      "optimized": "\\iron.webp",
+      "optimizedSize": 197802,
+      "compressionRatio": 0.9062618622802591,
+      "responsive": [
+        {
+          "width": 320,
+          "path": "\\iron-320w.webp",
+          "size": 28024
+        },
+        {
+          "width": 640,
+          "path": "\\iron-640w.webp",
+          "size": 89098
+        },
+        {
+          "width": 768,
+          "path": "\\iron-768w.webp",
+          "size": 122152
+        }
+      ]
+    },
+    {
+      "original": "metalscrap.jpg",
+      "originalSize": 59943,
+      "optimized": "\\metalscrap.webp",
+      "optimizedSize": 64592,
+      "compressionRatio": -0.07755701249520386,
+      "responsive": []
+    },
+    {
+      "original": "microwave.jpg",
+      "originalSize": 447961,
+      "optimized": "\\microwave.webp",
+      "optimizedSize": 122556,
+      "compressionRatio": 0.7264136833340402,
+      "responsive": [
+        {
+          "width": 320,
+          "path": "\\microwave-320w.webp",
+          "size": 5270
+        },
+        {
+          "width": 640,
+          "path": "\\microwave-640w.webp",
+          "size": 14656
+        },
+        {
+          "width": 768,
+          "path": "\\microwave-768w.webp",
+          "size": 20000
+        },
+        {
+          "width": 1024,
+          "path": "\\microwave-1024w.webp",
+          "size": 31942
+        },
+        {
+          "width": 1280,
+          "path": "\\microwave-1280w.webp",
+          "size": 46270
+        },
+        {
+          "width": 1920,
+          "path": "\\microwave-1920w.webp",
+          "size": 98812
+        }
+      ]
+    },
+    {
+      "original": "newspaper.png",
+      "originalSize": 3715739,
+      "optimized": "\\newspaper.webp",
+      "optimizedSize": 397412,
+      "compressionRatio": 0.8930463092267783,
+      "responsive": [
+        {
+          "width": 320,
+          "path": "\\newspaper-320w.webp",
+          "size": 29248
+        },
+        {
+          "width": 640,
+          "path": "\\newspaper-640w.webp",
+          "size": 103750
+        },
+        {
+          "width": 768,
+          "path": "\\newspaper-768w.webp",
+          "size": 140998
+        },
+        {
+          "width": 1024,
+          "path": "\\newspaper-1024w.webp",
+          "size": 223880
+        },
+        {
+          "width": 1280,
+          "path": "\\newspaper-1280w.webp",
+          "size": 307014
+        }
+      ]
+    },
+    {
+      "original": "paperscrap.png",
+      "originalSize": 3777018,
+      "optimized": "\\paperscrap.webp",
+      "optimizedSize": 453310,
+      "compressionRatio": 0.879982038740615,
+      "responsive": [
+        {
+          "width": 320,
+          "path": "\\paperscrap-320w.webp",
+          "size": 29826
+        },
+        {
+          "width": 640,
+          "path": "\\paperscrap-640w.webp",
+          "size": 107568
+        },
+        {
+          "width": 768,
+          "path": "\\paperscrap-768w.webp",
+          "size": 148814
+        },
+        {
+          "width": 1024,
+          "path": "\\paperscrap-1024w.webp",
+          "size": 243790
+        },
+        {
+          "width": 1280,
+          "path": "\\paperscrap-1280w.webp",
+          "size": 340070
+        }
+      ]
+    },
+    {
+      "original": "petbottels.png",
+      "originalSize": 2676285,
+      "optimized": "\\petbottels.webp",
+      "optimizedSize": 203106,
+      "compressionRatio": 0.924108979424837,
+      "responsive": [
+        {
+          "width": 320,
+          "path": "\\petbottels-320w.webp",
+          "size": 32164
+        },
+        {
+          "width": 640,
+          "path": "\\petbottels-640w.webp",
+          "size": 100654
+        },
+        {
+          "width": 768,
+          "path": "\\petbottels-768w.webp",
+          "size": 132088
+        }
+      ]
+    },
+    {
+      "original": "plasitcscrap.jpg",
+      "originalSize": 69726,
+      "optimized": "\\plasitcscrap.webp",
+      "optimizedSize": 58528,
+      "compressionRatio": 0.16060006310415054,
+      "responsive": [
+        {
+          "width": 320,
+          "path": "\\plasitcscrap-320w.webp",
+          "size": 6624
+        },
+        {
+          "width": 640,
+          "path": "\\plasitcscrap-640w.webp",
+          "size": 24658
+        },
+        {
+          "width": 768,
+          "path": "\\plasitcscrap-768w.webp",
+          "size": 34840
+        }
+      ]
+    },
+    {
+      "original": "refrigerator.jpg",
+      "originalSize": 28416,
+      "optimized": "\\refrigerator.webp",
+      "optimizedSize": 14944,
+      "compressionRatio": 0.4740990990990991,
+      "responsive": []
+    },
+    {
+      "original": "stainlesssteel.png",
+      "originalSize": 1280857,
+      "optimized": "\\stainlesssteel.webp",
+      "optimizedSize": 121460,
+      "compressionRatio": 0.9051728647304109,
+      "responsive": [
+        {
+          "width": 320,
+          "path": "\\stainlesssteel-320w.webp",
+          "size": 19266
+        },
+        {
+          "width": 640,
+          "path": "\\stainlesssteel-640w.webp",
+          "size": 60438
+        },
+        {
+          "width": 768,
+          "path": "\\stainlesssteel-768w.webp",
+          "size": 79658
+        }
+      ]
+    },
+    {
+      "original": "washingmachine.png",
+      "originalSize": 199760,
+      "optimized": "\\washingmachine.webp",
+      "optimizedSize": 25602,
+      "compressionRatio": 0.8718362034441329,
+      "responsive": [
+        {
+          "width": 320,
+          "path": "\\washingmachine-320w.webp",
+          "size": 7316
+        },
+        {
+          "width": 640,
+          "path": "\\washingmachine-640w.webp",
+          "size": 18362
+        },
+        {
+          "width": 768,
+          "path": "\\washingmachine-768w.webp",
+          "size": 23324
+        }
+      ]
+    },
+    {
+      "original": "woodenscrap.png",
+      "originalSize": 1961503,
+      "optimized": "\\woodenscrap.webp",
+      "optimizedSize": 266824,
+      "compressionRatio": 0.8639696192154689,
+      "responsive": [
+        {
+          "width": 320,
+          "path": "\\woodenscrap-320w.webp",
+          "size": 30700
+        },
+        {
+          "width": 640,
+          "path": "\\woodenscrap-640w.webp",
+          "size": 121090
+        },
+        {
+          "width": 768,
+          "path": "\\woodenscrap-768w.webp",
+          "size": 171562
+        }
+      ]
+    }
+  ]
+}

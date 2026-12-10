@@ -1,213 +1,209 @@
-import React, { useState, useEffect, lazy, Suspense } from 'react';
-import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
-import Header from './components/Header';
-import Footer from './components/Footer';
-import BookingModal from './components/BookingModal';
-import { Toaster } from './components/ui/toaster';
-import FloatingWhatsApp from './components/FloatingWhatsApp';
-import PerformanceMonitor from './components/PerformanceMonitor';
-import { preconnect, dnsPrefetch } from './utils/thirdPartyScripts';
+import { lazy, Suspense } from 'react';
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import Home from './pages/Home';
+import Layout from './components/Layout';
+import ScrollToTop from './components/ScrollToTop';
 
-// Lazy load all pages for better code splitting
-const Home = lazy(() => import('./pages/Home'));
-const Services = lazy(() => import('./pages/Services'));
+// Lazy-loaded pages
 const About = lazy(() => import('./pages/About'));
+const Services = lazy(() => import('./pages/Services'));
 const Contact = lazy(() => import('./pages/Contact'));
+const Blog = lazy(() => import('./pages/Blog'));
+const BlogPost = lazy(() => import('./pages/BlogPost'));
 const Locations = lazy(() => import('./pages/Locations'));
 const NotFound = lazy(() => import('./pages/NotFound'));
 const PrivacyPolicy = lazy(() => import('./pages/PrivacyPolicy'));
 const TermsAndConditions = lazy(() => import('./pages/TermsAndConditions'));
 const RequestAccountDeletion = lazy(() => import('./pages/RequestAccountDeletion'));
+const Partners = lazy(() => import('./pages/Partners'));
+const Marketplace = lazy(() => import('./pages/Marketplace'));
+const MarketplaceSearchResults = lazy(() => import('./pages/MarketplaceSearchResults'));
+const ElectronicsMarketplace = lazy(() => import('./pages/ElectronicsMarketplace'));
+const HouseholdMarketplace = lazy(() => import('./pages/HouseholdMarketplace'));
+const VehicleMarketplace = lazy(() => import('./pages/VehicleMarketplace'));
+const MetalMarketplace = lazy(() => import('./pages/MetalMarketplace'));
+const MarketplaceProductDetail = lazy(() => import('./pages/MarketplaceProductDetail'));
+const MarketplaceCheckout = lazy(() => import('./pages/MarketplaceCheckout'));
+const AccountDashboard = lazy(() => import('./pages/AccountDashboard'));
+const LivePickupTracking = lazy(() => import('./pages/LivePickupTracking'));
+  const PickupCompletionReceipt = lazy(() => import('./pages/PickupCompletionReceipt'));
+  const PickupExperienceFeedback = lazy(() => import('./pages/PickupExperienceFeedback'));
+
+// Service Pages — single dynamic page
+const ServicePage = lazy(() => import('./pages/ServicePage'));
+
+// SEO Dynamic Pages
+const ScrapDynamicPage = lazy(() => import('./pages/ScrapDynamicPage'));
+const LocationTemplate = lazy(() => import('./pages/LocationPage'));
+
+// ExtraLocationPages (lazy)
+const ScrapDealerinAndheri = lazy(() => import('./ExtraLocationPages/ScrapDealerinAndheri'));
+const ScrapDealerinAndheriEast = lazy(() => import('./ExtraLocationPages/ScrapDealerinAndheriEast'));
+const ScrapDealerinBhandup = lazy(() => import('./ExtraLocationPages/ScrapDealerinBhandup'));
+const ScrapDealerinByculla = lazy(() => import('./ExtraLocationPages/ScrapDealerinByculla'));
+const ScrapDealerinChembur = lazy(() => import('./ExtraLocationPages/ScrapDealerinChembur'));
+const ScrapDealerinColaba = lazy(() => import('./ExtraLocationPages/ScrapDealerinColaba'));
+const ScrapDealerinCST = lazy(() => import('./ExtraLocationPages/ScrapDealerinCST'));
+const ScrapDealerinDadarEast = lazy(() => import('./ExtraLocationPages/ScrapDealerinDadarEast'));
+const ScrapDealerinDadarWest = lazy(() => import('./ExtraLocationPages/ScrapDealerinDadarWest'));
+const ScrapDealerinFort = lazy(() => import('./ExtraLocationPages/ScrapDealerinFort'));
+const ScrapDealerinGhatkoparEast = lazy(() => import('./ExtraLocationPages/ScrapDealerinGhatkoparEast'));
+const ScrapDealerinGhatkoparWest = lazy(() => import('./ExtraLocationPages/ScrapDealerinGhatkoparWest'));
+const ScrapDealerinGoregaonEast = lazy(() => import('./ExtraLocationPages/ScrapDealerinGoregaonEast'));
+const ScrapDealerinGoregaonWest = lazy(() => import('./ExtraLocationPages/ScrapDealerinGoregaonWest'));
+const ScrapDealerinGrantRoad = lazy(() => import('./ExtraLocationPages/ScrapDealerinGrantRoad'));
+const ScrapDealerinJogeshwariEast = lazy(() => import('./ExtraLocationPages/ScrapDealerinJogeshwariEast'));
+const ScrapDealerinJogeshwariWest = lazy(() => import('./ExtraLocationPages/ScrapDealerinJogeshwariWest'));
+const ScrapDealerinKandivaliEast = lazy(() => import('./ExtraLocationPages/ScrapDealerinKandivaliEast'));
+const ScrapDealerinKandivaliWest = lazy(() => import('./ExtraLocationPages/ScrapDealerinKandivaliWest'));
+const ScrapDealerinKurla = lazy(() => import('./ExtraLocationPages/ScrapDealerinKurla'));
+const ScrapDealerinLowerParel = lazy(() => import('./ExtraLocationPages/ScrapDealerinLowerParel'));
+const ScrapDealerinMaladEast = lazy(() => import('./ExtraLocationPages/ScrapDealerinMaladEast'));
+const ScrapDealerinMaladWest = lazy(() => import('./ExtraLocationPages/ScrapDealerinMaladWest'));
+const ScrapDealerinMulund = lazy(() => import('./ExtraLocationPages/ScrapDealerinMulund'));
+const ScrapDealerinSion = lazy(() => import('./ExtraLocationPages/ScrapDealerinSion'));
+const ScrapDealerinVidyavihar = lazy(() => import('./ExtraLocationPages/ScrapDealerinVidyavihar'));
+const ScrapDealerinVikhroli = lazy(() => import('./ExtraLocationPages/ScrapDealerinVikhroli'));
+const ScrapDealerinWadala = lazy(() => import('./ExtraLocationPages/ScrapDealerinWadala'));
+const ScrapDealerinWorli = lazy(() => import('./ExtraLocationPages/ScrapDealerinWorli'));
+
+// Scrap Category Pages (lazy)
+const ACScrapPage = lazy(() => import('./Scrap Category Pages/ACScrapPage'));
+const AluminiumScrapPage = lazy(() => import('./Scrap Category Pages/AluminiumScrapPage'));
+const BrassScrapPage = lazy(() => import('./Scrap Category Pages/BrassScrapPage'));
+const CopperScrapPage = lazy(() => import('./Scrap Category Pages/CopperScrapPage'));
+const EwasteScrapPage = lazy(() => import('./Scrap Category Pages/E-wasteScrapPage'));
+const IronSteelScrapPage = lazy(() => import('./Scrap Category Pages/Iron&SteelScrapPage'));
+const MicrowaveScrapPage = lazy(() => import('./Scrap Category Pages/MicrowaveScrapPage'));
+const RefrigeratorScrapPage = lazy(() => import('./Scrap Category Pages/RefrigiratorScrapPage'));
+const StainlessSteelScrapPage = lazy(() => import('./Scrap Category Pages/StainlessSteelScrapPage'));
+const WashingMachineScrapPage = lazy(() => import('./Scrap Category Pages/WashingmachineScrapPage'));
+
+// Location Pages (lazy — converted from static imports)
 const Bandra = lazy(() => import('./pages/Bandra'));
+const BandraEast = lazy(() => import('./pages/BandraEast'));
+const Dharavi = lazy(() => import('./pages/Dharavi'));
+const DharaviKoliwada = lazy(() => import('./pages/DharaviKoliwada'));
+const Goregaon = lazy(() => import('./pages/Goregaon'));
 const Jogeshwari = lazy(() => import('./pages/Jogeshwari'));
 const Kandivali = lazy(() => import('./pages/Kandivali'));
 const Mahim = lazy(() => import('./pages/Mahim'));
-const BandraEast = lazy(() => import('./pages/BandraEast'));
-const Dharavi = lazy(() => import('./pages/Dharavi'));
 const Nalasopara = lazy(() => import('./pages/Nalasopara'));
-const DharaviKoliwada = lazy(() => import('./pages/DharaviKoliwada'));
-const Goregaon = lazy(() => import('./pages/Goregaon'));
-const AndheriWest = lazy(() => import('./Extra Location pages /ScrapDealerinAndheri'));
-const AndheriEast = lazy(() => import('./Extra Location pages /ScrapDealerinAndheriEast'));
-const JogeshwariWest = lazy(() => import('./Extra Location pages /ScrapDealerinJogeshwariWest'));
-const JogeshwariEast = lazy(() => import('./Extra Location pages /ScrapDealerinJogeshwariEast'));
-const GoregaonEast = lazy(() => import('./Extra Location pages /ScrapDealerinGoregaonEast'));
-const GoregaonWest = lazy(() => import('./Extra Location pages /ScrapDealerinGoregaonWest'));
-const MaladEast = lazy(() => import('./Extra Location pages /ScrapDealerinMaladEast'));
-const MaladWest = lazy(() => import('./Extra Location pages /ScrapDealerinMaladWest'));
-const KandivaliEast = lazy(() => import('./Extra Location pages /ScrapDealerinKandivaliEast'));
-const KandivaliWest = lazy(() => import('./Extra Location pages /ScrapDealerinKandivaliWest'));
-const Sion = lazy(() => import('./Extra Location pages /ScrapDealerinSion'));
-const Kurla = lazy(() => import('./Extra Location pages /ScrapDealerinKurla'));
-const Chembur = lazy(() => import('./Extra Location pages /ScrapDealerinChembur'));
-const GhatkoparEast = lazy(() => import('./Extra Location pages /ScrapDealerinGhatkoparEast'));
-const GhatkoparWest = lazy(() => import('./Extra Location pages /ScrapDealerinGhatkoparWest'));
-const Vidyavihar = lazy(() => import('./Extra Location pages /ScrapDealerinVidyavihar'));
-const Mulund = lazy(() => import('./Extra Location pages /ScrapDealerinMulund'));
-const Bhandup = lazy(() => import('./Extra Location pages /ScrapDealerinBhandup'));
-const Vikhroli = lazy(() => import('./Extra Location pages /ScrapDealerinVikhroli'));
-const Wadala = lazy(() => import('./Extra Location pages /ScrapDealerinWadala'));
-const LowerParel = lazy(() => import('./Extra Location pages /ScrapDealerinLowerParel'));
-const Worli = lazy(() => import('./Extra Location pages /ScrapDealerinWorli'));
-const Byculla = lazy(() => import('./Extra Location pages /ScrapDealerinByculla'));
-const GrantRoad = lazy(() => import('./Extra Location pages /ScrapDealerinGrantRoad'));
-const CST = lazy(() => import('./Extra Location pages /ScrapDealerinCST'));
-const Colaba = lazy(() => import('./Extra Location pages /ScrapDealerinColaba'));
-const Fort = lazy(() => import('./Extra Location pages /ScrapDealerinFort'));
-const DadarEast = lazy(() => import('./Extra Location pages /ScrapDealerinDadarEast'));
-const DadarWest = lazy(() => import('./Extra Location pages /ScrapDealerinDadarWest'));
-const Blog = lazy(() => import('./pages/Blog'));
-const BlogPost = lazy(() => import('./pages/BlogPost'));
-const ScrapCollectionPage = lazy(() => import('./pages/ScrapCollectionPage'));
-const DemolitionServicePage = lazy(() => import('./pages/DemolitionServicePage'));
-const DismantlingPage = lazy(() => import('./pages/DismantlingPage'));
-const PaperShreddingPage = lazy(() => import('./pages/PaperShreddingPage'));
-const SocietyTieUpPage = lazy(() => import('./pages/SocietyTieUpPage'));
-const JunkRemovalServicePage = lazy(() => import('./pages/JunkRemovalServicePage'));
-const VehicleScrappingPage = lazy(() => import('./pages/VehicleScrappingPage'));
-// Scrap Category Pages
-const AluminiumScrapPage = lazy(() => import('./Scrap Category Pages/AluminiumScrapPage'));
-const CopperScrapPage = lazy(() => import('./Scrap Category Pages/CopperScrapPage'));
-const BrassScrapPage = lazy(() => import('./Scrap Category Pages/BrassScrapPage'));
-const IronSteelScrapPage = lazy(() => import('./Scrap Category Pages/Iron&SteelScrapPage'));
-const StainlessSteelScrapPage = lazy(() => import('./Scrap Category Pages/StainlessSteelScrappage'));
-const EWastePage = lazy(() => import('./Scrap Category Pages/E-wasteScrapPage'));
-const ACScrapPage = lazy(() => import('./Scrap Category Pages/ACScrapPage'));
-const RefrigeratorScrapPage = lazy(() => import('./Scrap Category Pages/RefrigiratorScrapPage'));
-const WashingMachineScrapPage = lazy(() => import('./Scrap Category Pages/WashingmachineScrapPage'));
-const MicrowaveScrapPage = lazy(() => import('./Scrap Category Pages/MicrowaveScrapPage'));
 
-function ScrollToTop() {
-  const { pathname } = useLocation();
-  useEffect(() => {
-    window.scrollTo(0, 0);
-
-    // GA4 Page View Tracking
-    window.dataLayer = window.dataLayer || [];
-    window.dataLayer.push({
-      event: 'pageview',
-      page: pathname,
-    });
-    
-  }, [pathname]);
-  return null;
-}
+const fallback = (
+  <div className="min-h-screen flex items-center justify-center">
+    <div className="w-8 h-8 border-4 border-green-500 border-t-transparent rounded-full animate-spin" />
+  </div>
+);
 
 function App() {
-  const [isModalOpen, setIsModalOpen] = useState(false);
-  const [initialService, setInitialService] = useState('');
-
-  // Preconnect to third-party domains for better performance
-  useEffect(() => {
-    // Preconnect to WhatsApp API domain
-    preconnect('https://wa.me');
-    dnsPrefetch('https://wa.me');
-    
-    // Already preconnected in HTML: GTM and Google Fonts
-  }, []);
-
-  const openModal = (service = '') => {
-    setInitialService(service);
-    setIsModalOpen(true);
-  };
-
-  const closeModal = () => {
-    setIsModalOpen(false);
-    setInitialService('');
-  };
-
-  // Wrapper to pass props to route elements
-  const renderWithProps = (element, props) => {
-    return React.cloneElement(element, props);
-  };
-
   return (
     <Router>
       <ScrollToTop />
-      <PerformanceMonitor />
-      <div className="min-h-screen flex flex-col bg-white">
-        <Header openModal={openModal} />
-        <main className="flex-grow">
-          <Suspense fallback={
-            <div className="flex items-center justify-center min-h-screen">
-              <div className="animate-spin rounded-full h-16 w-16 border-t-4 border-b-4 border-green-600"></div>
-            </div>
-          }>
-            <Routes>
-              <Route path="/" element={renderWithProps(<Home />, { openModal })} />
-              <Route path="/services" element={renderWithProps(<Services />, { openModal })} />
-              <Route path="/about" element={renderWithProps(<About />, { openModal })} />
-              <Route path="/contact" element={renderWithProps(<Contact />, { openModal })} />
-              <Route path="/locations" element={renderWithProps(<Locations />, { openModal })} />
-              <Route path="/privacy-policy" element={<PrivacyPolicy />} />
-              <Route path="/request-account-deletion" element={<RequestAccountDeletion />} />
-              <Route path="/terms-and-conditions" element={<TermsAndConditions />} />
-              <Route path="/bandra" element={renderWithProps(<Bandra />, { openModal })} />
-              <Route path="/jogeshwari" element={renderWithProps(<Jogeshwari />, { openModal })} />
-              <Route path="/kandivali" element={renderWithProps(<Kandivali />, { openModal })} />
-              <Route path="/mahim" element={renderWithProps(<Mahim />, { openModal })} />
-              <Route path="/bandra-east" element={renderWithProps(<BandraEast />, { openModal })} />
-              <Route path="/dharavi" element={renderWithProps(<Dharavi />, { openModal })} />
-              <Route path="/nalasopara" element={renderWithProps(<Nalasopara />, { openModal })} />
-              <Route path="/dharavi-koliwada" element={renderWithProps(<DharaviKoliwada />, { openModal })} />
-              <Route path="/goregaon" element={renderWithProps(<Goregaon />, { openModal })} />
-              <Route path="/scrap-dealer-in-andheri" element={renderWithProps(<AndheriWest />, { openModal })} />
-              <Route path="/scrap-dealer-in-andheri-east" element={renderWithProps(<AndheriEast />, { openModal })} />
-              <Route path="/scrap-dealer-in-jogeshwari-west" element={renderWithProps(<JogeshwariWest />, { openModal })} />
-              <Route path="/scrap-dealer-in-jogeshwari-east" element={renderWithProps(<JogeshwariEast />, { openModal })} />
-              <Route path="/scrap-dealer-in-goregaon-east" element={renderWithProps(<GoregaonEast />, { openModal })} />
-              <Route path="/scrap-dealer-in-goregaon-west" element={renderWithProps(<GoregaonWest />, { openModal })} />
-              <Route path="/scrap-dealer-in-malad-east" element={renderWithProps(<MaladEast />, { openModal })} />
-              <Route path="/scrap-dealer-in-malad-west" element={renderWithProps(<MaladWest />, { openModal })} />
-              <Route path="/scrap-dealer-in-kandivali-east" element={renderWithProps(<KandivaliEast />, { openModal })} />
-              <Route path="/scrap-dealer-in-kandivali-west" element={renderWithProps(<KandivaliWest />, { openModal })} />
-              <Route path="/scrap-dealer-in-sion" element={renderWithProps(<Sion />, { openModal })} />
-              <Route path="/scrap-dealer-in-kurla" element={renderWithProps(<Kurla />, { openModal })} />
-              <Route path="/scrap-dealer-in-chembur" element={renderWithProps(<Chembur />, { openModal })} />
-              <Route path="/scrap-dealer-in-ghatkopar-east" element={renderWithProps(<GhatkoparEast />, { openModal })} />
-              <Route path="/scrap-dealer-in-ghatkopar-west" element={renderWithProps(<GhatkoparWest />, { openModal })} />
-              <Route path="/scrap-dealer-in-vidyavihar" element={renderWithProps(<Vidyavihar />, { openModal })} />
-              <Route path="/scrap-dealer-in-mulund" element={renderWithProps(<Mulund />, { openModal })} />
-              <Route path="/scrap-dealer-in-bhandup" element={renderWithProps(<Bhandup />, { openModal })} />
-              <Route path="/scrap-dealer-in-vikhroli" element={renderWithProps(<Vikhroli />, { openModal })} />
-              <Route path="/scrap-dealer-in-wadala" element={renderWithProps(<Wadala />, { openModal })} />
-              <Route path="/scrap-dealer-in-lower-parel" element={renderWithProps(<LowerParel />, { openModal })} />
-              <Route path="/scrap-dealer-in-worli" element={renderWithProps(<Worli />, { openModal })} />
-              <Route path="/scrap-dealer-in-byculla" element={renderWithProps(<Byculla />, { openModal })} />
-              <Route path="/scrap-dealer-in-grant-road" element={renderWithProps(<GrantRoad />, { openModal })} />
-              <Route path="/scrap-dealer-in-cst" element={renderWithProps(<CST />, { openModal })} />
-              <Route path="/scrap-dealer-in-colaba" element={renderWithProps(<Colaba />, { openModal })} />
-              <Route path="/scrap-dealer-in-fort" element={renderWithProps(<Fort />, { openModal })} />
-              <Route path="/scrap-dealer-in-dadar-east" element={renderWithProps(<DadarEast />, { openModal })} />
-              <Route path="/scrap-dealer-in-dadar-west" element={renderWithProps(<DadarWest />, { openModal })} />
-              <Route path="/blog" element={renderWithProps(<Blog />, { openModal })} />
-              <Route path="/blog/:slug" element={renderWithProps(<BlogPost />, { openModal })} />
-              <Route path="/services/scrap-collection" element={renderWithProps(<ScrapCollectionPage />, { openModal })} />
-              <Route path="/services/demolition-service" element={renderWithProps(<DemolitionServicePage />, { openModal })} />
-              <Route path="/services/dismantling" element={renderWithProps(<DismantlingPage />, { openModal })} />
-              <Route path="/services/paper-shredding" element={renderWithProps(<PaperShreddingPage />, { openModal })} />
-              <Route path="/services/society-tie-up" element={renderWithProps(<SocietyTieUpPage />, { openModal })} />
-              <Route path="/services/junk-removal-service" element={renderWithProps(<JunkRemovalServicePage />, { openModal })} />
-              <Route path="/services/vehicle-scrapping" element={renderWithProps(<VehicleScrappingPage />, { openModal })} />
-              <Route path="/sell-aluminium-scrap-mumbai" element={renderWithProps(<AluminiumScrapPage />, { openModal })} />
-              <Route path="/sell-copper-scrap-mumbai" element={renderWithProps(<CopperScrapPage />, { openModal })} />
-              <Route path="/sell-brass-scrap-mumbai" element={renderWithProps(<BrassScrapPage />, { openModal })} />
-              <Route path="/sell-iron-steel-scrap-mumbai" element={renderWithProps(<IronSteelScrapPage />, { openModal })} />
-              <Route path="/sell-stainless-steel-scrap-mumbai" element={renderWithProps(<StainlessSteelScrapPage />, { openModal })} />
-              <Route path="/sell-e-waste-mumbai" element={renderWithProps(<EWastePage />, { openModal })} />
-              <Route path="/sell-ac-scrap-mumbai" element={renderWithProps(<ACScrapPage />, { openModal })} />
-              <Route path="/sell-refrigerator-scrap-mumbai" element={renderWithProps(<RefrigeratorScrapPage />, { openModal })} />
-              <Route path="/sell-washing-machine-scrap-mumbai" element={renderWithProps(<WashingMachineScrapPage />, { openModal })} />
-              <Route path="/sell-microwave-scrap-mumbai" element={renderWithProps(<MicrowaveScrapPage />, { openModal })} />
-              <Route path="*" element={<NotFound />} />
-            </Routes>
-          </Suspense>
-        </main>
-        <Footer />
-        <BookingModal isOpen={isModalOpen} onClose={closeModal} initialService={initialService} />
-        <Toaster />
-        <FloatingWhatsApp />
-      </div>
+      <Suspense fallback={fallback}>
+        <Routes>
+
+          {/* Home */}
+          <Route path="/" element={<Home />} />
+
+          {/* Standard Pages */}
+          <Route path="/about" element={<Layout><About /></Layout>} />
+          <Route path="/services" element={<Layout><Services /></Layout>} />
+          <Route path="/contact" element={<Layout><Contact /></Layout>} />
+          <Route path="/scrapiz-partners" element={<Layout><Partners /></Layout>} />
+          <Route path="/marketplace" element={<Layout><Marketplace /></Layout>} />
+          <Route path="/marketplace/search" element={<Layout><MarketplaceSearchResults /></Layout>} />
+          <Route path="/marketplace/household" element={<Layout><HouseholdMarketplace /></Layout>} />
+          <Route path="/marketplace/electronics" element={<Layout><ElectronicsMarketplace /></Layout>} />
+          <Route path="/marketplace/vehicles" element={<Layout><VehicleMarketplace /></Layout>} />
+          <Route path="/marketplace/metals" element={<Layout><MetalMarketplace /></Layout>} />
+          <Route path="/marketplace/checkout/:step" element={<Layout><MarketplaceCheckout /></Layout>} />
+          <Route path="/my-account/pickups/:orderId/tracking" element={<Layout><LivePickupTracking /></Layout>} />
+            <Route path="/my-account/pickups/:orderId/receipt" element={<Layout><PickupCompletionReceipt /></Layout>} />
+            <Route path="/my-account/pickups/:orderId/feedback" element={<Layout><PickupExperienceFeedback /></Layout>} />
+          <Route path="/my-account/:tab?" element={<Layout><AccountDashboard /></Layout>} />
+          <Route path="/marketplace/:category/:productSlug" element={<Layout><MarketplaceProductDetail /></Layout>} />
+          <Route path="/blog" element={<Layout><Blog /></Layout>} />
+          <Route path="/blog/:slug" element={<Layout><BlogPost /></Layout>} />
+          <Route path="/locations" element={<Layout><Locations /></Layout>} />
+          <Route path="/privacy-policy" element={<Layout><PrivacyPolicy /></Layout>} />
+          <Route path="/terms-and-conditions" element={<Layout><TermsAndConditions /></Layout>} />
+          <Route path="/request-account-deletion" element={<Layout><RequestAccountDeletion /></Layout>} />
+          <Route path="/delete-account" element={<Layout><RequestAccountDeletion /></Layout>} />
+          <Route path="/partner-delete-account" element={<Layout><RequestAccountDeletion /></Layout>} />
+          <Route path="/partner/delete-account" element={<Layout><RequestAccountDeletion /></Layout>} />
+          <Route path="/partners/delete-account" element={<Layout><RequestAccountDeletion /></Layout>} />
+
+          {/* Service Routes — single dynamic route */}
+          <Route path="/services/:serviceSlug" element={<Layout><ServicePage /></Layout>} />
+
+          {/* Extra Location Routes */}
+          {/* <Route path="/locations/andheri" element={<Layout><ScrapDealerinAndheri /></Layout>} />
+          <Route path="/locations/andheri-east" element={<Layout><ScrapDealerinAndheriEast /></Layout>} />
+          <Route path="/locations/bhandup" element={<Layout><ScrapDealerinBhandup /></Layout>} />
+          <Route path="/locations/byculla" element={<Layout><ScrapDealerinByculla /></Layout>} />
+          <Route path="/locations/chembur" element={<Layout><ScrapDealerinChembur /></Layout>} />
+          <Route path="/locations/colaba" element={<Layout><ScrapDealerinColaba /></Layout>} />
+          <Route path="/locations/cst" element={<Layout><ScrapDealerinCST /></Layout>} />
+          <Route path="/locations/dadar-east" element={<Layout><ScrapDealerinDadarEast /></Layout>} />
+          <Route path="/locations/dadar-west" element={<Layout><ScrapDealerinDadarWest /></Layout>} />
+          <Route path="/locations/fort" element={<Layout><ScrapDealerinFort /></Layout>} />
+          <Route path="/locations/ghatkopar-east" element={<Layout><ScrapDealerinGhatkoparEast /></Layout>} />
+          <Route path="/locations/ghatkopar-west" element={<Layout><ScrapDealerinGhatkoparWest /></Layout>} />
+          <Route path="/locations/goregaon-east" element={<Layout><ScrapDealerinGoregaonEast /></Layout>} />
+          <Route path="/locations/goregaon-west" element={<Layout><ScrapDealerinGoregaonWest /></Layout>} />
+          <Route path="/locations/grant-road" element={<Layout><ScrapDealerinGrantRoad /></Layout>} />
+          <Route path="/locations/jogeshwari-east" element={<Layout><ScrapDealerinJogeshwariEast /></Layout>} />
+          <Route path="/locations/jogeshwari-west" element={<Layout><ScrapDealerinJogeshwariWest /></Layout>} />
+          <Route path="/locations/kandivali-east" element={<Layout><ScrapDealerinKandivaliEast /></Layout>} />
+          <Route path="/locations/kandivali-west" element={<Layout><ScrapDealerinKandivaliWest /></Layout>} />
+          <Route path="/locations/kurla" element={<Layout><ScrapDealerinKurla /></Layout>} />
+          <Route path="/locations/lower-parel" element={<Layout><ScrapDealerinLowerParel /></Layout>} />
+          <Route path="/locations/malad-east" element={<Layout><ScrapDealerinMaladEast /></Layout>} />
+          <Route path="/locations/malad-west" element={<Layout><ScrapDealerinMaladWest /></Layout>} />
+          <Route path="/locations/mulund" element={<Layout><ScrapDealerinMulund /></Layout>} />
+          <Route path="/locations/sion" element={<Layout><ScrapDealerinSion /></Layout>} />
+          <Route path="/locations/vidyavihar" element={<Layout><ScrapDealerinVidyavihar /></Layout>} />
+          <Route path="/locations/vikhroli" element={<Layout><ScrapDealerinVikhroli /></Layout>} />
+          <Route path="/locations/wadala" element={<Layout><ScrapDealerinWadala /></Layout>} />
+          <Route path="/locations/worli" element={<Layout><ScrapDealerinWorli /></Layout>} /> */}
+
+          {/* Your local Location Pages */}
+          <Route path="/locations/bandra" element={<Layout><Bandra /></Layout>} />
+          <Route path="/locations/bandra-east" element={<Layout><BandraEast /></Layout>} />
+          <Route path="/locations/dharavi" element={<Layout><Dharavi /></Layout>} />
+          <Route path="/locations/dharavi-koliwada" element={<Layout><DharaviKoliwada /></Layout>} />
+          <Route path="/locations/goregaon" element={<Layout><Goregaon /></Layout>} />
+          <Route path="/locations/jogeshwari" element={<Layout><Jogeshwari /></Layout>} />
+          <Route path="/locations/kandivali" element={<Layout><Kandivali /></Layout>} />
+          <Route path="/locations/mahim" element={<Layout><Mahim /></Layout>} />
+          <Route path="/locations/nalasopara" element={<Layout><Nalasopara /></Layout>} />
+
+          {/* Scrap Category Routes */}
+          <Route path="/sell-ac-scrap-mumbai" element={<Layout><ACScrapPage /></Layout>} />
+          <Route path="/sell-aluminium-scrap-mumbai" element={<Layout><AluminiumScrapPage /></Layout>} />
+          <Route path="/sell-brass-scrap-mumbai" element={<Layout><BrassScrapPage /></Layout>} />
+          <Route path="/sell-copper-scrap-mumbai" element={<Layout><CopperScrapPage /></Layout>} />
+          <Route path="/sell-e-waste-mumbai" element={<Layout><EwasteScrapPage /></Layout>} />
+          <Route path="/sell-iron-steel-scrap-mumbai" element={<Layout><IronSteelScrapPage /></Layout>} />
+          <Route path="/sell-microwave-scrap-mumbai" element={<Layout><MicrowaveScrapPage /></Layout>} />
+          <Route path="/sell-refrigerator-scrap-mumbai" element={<Layout><RefrigeratorScrapPage /></Layout>} />
+          <Route path="/sell-stainless-steel-scrap-mumbai" element={<Layout><StainlessSteelScrapPage /></Layout>} />
+          <Route path="/sell-washing-machine-scrap-mumbai" element={<Layout><WashingMachineScrapPage /></Layout>} />
+
+          {/* Dynamic SEO Route */}
+          <Route path="/:slug" element={<Layout><ScrapDynamicPage /></Layout>} />
+
+          {/* Dynamic Location Route */}
+          <Route path="/locations/:locationSlug" element={<Layout><LocationTemplate /></Layout>} />
+          <Route path="/:locationSlug" element={<Layout><LocationTemplate /></Layout>} />
+
+
+          {/* 404 */}
+          <Route path="*" element={<Layout><NotFound /></Layout>} />
+
+        </Routes>
+      </Suspense>
     </Router>
   );
 }

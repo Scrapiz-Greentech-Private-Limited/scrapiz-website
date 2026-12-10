@@ -1,0 +1,12 @@
+{"timestamp":"2026-12-10T06:15:20.537Z","level":"INFO","message":"Logger initialized","sessionId":1796883320530}
+{"timestamp":"2026-12-10T06:15:20.563Z","level":"INFO","message":"Backup directory initialized","sessionId":1796883320530}
+{"timestamp":"2026-12-10T06:15:20.573Z","level":"INFO","message":"Checking 4 resources for blocking","sessionId":1796883320530}
+{"timestamp":"2026-12-10T06:15:20.573Z","level":"INFO","message":"Parsing robots.txt file","sessionId":1796883320530}
+{"timestamp":"2026-12-10T06:15:20.593Z","level":"INFO","message":"Parsing robots.txt file","sessionId":1796883320530}
+{"timestamp":"2026-12-10T06:15:20.599Z","level":"INFO","message":"Parsing robots.txt file","sessionId":1796883320530}
+{"timestamp":"2026-12-10T06:15:20.592Z","level":"INFO","message":"Robots.txt parsed successfully","sessionId":1796883320530,"data":{"userAgents":1,"sitemaps":0}}
+{"timestamp":"2026-12-10T06:15:20.599Z","level":"INFO","message":"Robots.txt parsed successfully","sessionId":1796883320530,"data":{"userAgents":1,"sitemaps":0}}
+{"timestamp":"2026-12-10T06:15:20.672Z","level":"INFO","message":"Robots.txt parsed successfully","sessionId":1796883320530,"data":{"userAgents":1,"sitemaps":0}}
+{"timestamp":"2026-12-10T06:15:20.672Z","level":"INFO","message":"Parsing robots.txt file","sessionId":1796883320530}
+{"timestamp":"2026-12-10T06:15:20.691Z","level":"INFO","message":"Robots.txt parsed successfully","sessionId":1796883320530,"data":{"userAgents":1,"sitemaps":0}}
+{"timestamp":"2026-12-10T06:15:20.692Z","level":"INFO","message":"Found 3 blocked resources","sessionId":1796883320530}

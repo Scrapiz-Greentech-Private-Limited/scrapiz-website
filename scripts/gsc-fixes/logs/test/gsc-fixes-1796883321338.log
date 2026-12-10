@@ -1,0 +1,16 @@
+{"timestamp":"2026-12-10T06:15:21.344Z","level":"INFO","message":"Logger initialized","sessionId":1796883321338}
+{"timestamp":"2026-12-10T06:15:21.351Z","level":"INFO","message":"Backup directory initialized","sessionId":1796883321338}
+{"timestamp":"2026-12-10T06:15:21.359Z","level":"INFO","message":"Validating robots.txt","sessionId":1796883321338}
+{"timestamp":"2026-12-10T06:15:21.360Z","level":"INFO","message":"Parsing robots.txt file","sessionId":1796883321338}
+{"timestamp":"2026-12-10T06:15:21.365Z","level":"INFO","message":"Robots.txt parsed successfully","sessionId":1796883321338,"data":{"userAgents":1,"sitemaps":1}}
+{"timestamp":"2026-12-10T06:15:21.366Z","level":"INFO","message":"Parsing robots.txt file","sessionId":1796883321338}
+{"timestamp":"2026-12-10T06:15:21.370Z","level":"INFO","message":"Robots.txt parsed successfully","sessionId":1796883321338,"data":{"userAgents":1,"sitemaps":1}}
+{"timestamp":"2026-12-10T06:15:21.370Z","level":"INFO","message":"Parsing robots.txt file","sessionId":1796883321338}
+{"timestamp":"2026-12-10T06:15:21.379Z","level":"INFO","message":"Robots.txt parsed successfully","sessionId":1796883321338,"data":{"userAgents":1,"sitemaps":1}}
+{"timestamp":"2026-12-10T06:15:21.380Z","level":"INFO","message":"Parsing robots.txt file","sessionId":1796883321338}
+{"timestamp":"2026-12-10T06:15:21.387Z","level":"INFO","message":"Robots.txt parsed successfully","sessionId":1796883321338,"data":{"userAgents":1,"sitemaps":1}}
+{"timestamp":"2026-12-10T06:15:21.387Z","level":"INFO","message":"Parsing robots.txt file","sessionId":1796883321338}
+{"timestamp":"2026-12-10T06:15:21.396Z","level":"INFO","message":"Robots.txt parsed successfully","sessionId":1796883321338,"data":{"userAgents":1,"sitemaps":1}}
+{"timestamp":"2026-12-10T06:15:21.396Z","level":"INFO","message":"Parsing robots.txt file","sessionId":1796883321338}
+{"timestamp":"2026-12-10T06:15:21.405Z","level":"INFO","message":"Robots.txt validation: invalid","sessionId":1796883321338,"data":{"issueCount":2}}
+{"timestamp":"2026-12-10T06:15:21.405Z","level":"INFO","message":"Robots.txt parsed successfully","sessionId":1796883321338,"data":{"userAgents":1,"sitemaps":1}}

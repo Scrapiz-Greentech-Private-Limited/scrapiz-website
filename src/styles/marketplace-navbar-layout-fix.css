@@ -1,0 +1,169 @@
+.marketplace-desktop-header {
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transform: translateY(0);
+  opacity: 1;
+  transition: transform 380ms ease, opacity 280ms ease;
+}
+
+.marketplace-desktop-header.is-visible {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.marketplace-desktop-header.is-hidden {
+  transform: translateY(-130px);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.marketplace-desktop-nav {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: auto;
+  min-width: 0;
+  min-height: 70px;
+  gap: clamp(16px, 1.8vw, 28px);
+  padding: 12px clamp(22px, 2.2vw, 32px);
+}
+
+.marketplace-nav-group-left,
+.marketplace-nav-group-right {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(14px, 1.5vw, 24px);
+  margin-left: 0;
+}
+
+.marketplace-navbar-logo {
+  flex: none;
+  font-family: "League Spartan", sans-serif;
+  font-size: clamp(32px, 2.5vw, 38px);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1;
+  padding: 0 4px;
+  transition: transform 0.2s ease;
+}
+
+.marketplace-navbar-logo:hover {
+  transform: scale(1.04);
+}
+
+.marketplace-nav-link {
+  font-size: clamp(13.5px, 1.05vw, 15.5px);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.marketplace-nav-link.is-active::after {
+  bottom: -6px;
+}
+
+.marketplace-nav-back {
+  position: absolute;
+  top: 50%;
+  left: clamp(16px, 2vw, 32px);
+  transform: translateY(-50%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 40px;
+  padding: 0 15px;
+  border: 1px solid #d6e2d9;
+  border-radius: 999px;
+  background: #fff;
+  color: #145b3a;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  box-shadow: 0 4px 16px rgba(15, 48, 27, 0.08);
+  transition: background 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+}
+
+.marketplace-nav-back:hover {
+  background: #f1f7f1;
+  border-color: #167647;
+  color: #0e4c2f;
+}
+
+.marketplace-mobile-back {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border: 1px solid #d6e2d9;
+  border-radius: 999px;
+  background: #fff;
+  color: #145b3a;
+  text-decoration: none;
+  flex: none;
+}
+
+.marketplace-mobile-back:hover {
+  background: #f1f7f1;
+}
+
+.marketplace-nav-actions {
+  position: absolute;
+  top: 50%;
+  right: clamp(16px, 2vw, 32px);
+  transform: translateY(-50%);
+  gap: 10px;
+}
+
+.marketplace-basket-button,
+.marketplace-login-button {
+  min-height: 38px;
+  font-size: 12.5px;
+  font-weight: 600;
+}
+
+@media (max-width: 1380px) and (min-width: 1121px) {
+  .marketplace-desktop-nav {
+    gap: clamp(12px, 1.25vw, 18px);
+    padding: 10px clamp(16px, 1.6vw, 24px);
+  }
+
+  .marketplace-nav-group-left,
+  .marketplace-nav-group-right {
+    gap: clamp(10px, 1.1vw, 16px);
+  }
+
+  .marketplace-nav-link {
+    font-size: clamp(12.5px, 0.98vw, 14px);
+  }
+
+  .marketplace-navbar-logo {
+    font-size: clamp(29px, 2.3vw, 34px);
+  }
+
+  .marketplace-nav-back {
+    left: 14px;
+    padding: 0 12px;
+    font-size: 12px;
+  }
+
+  .marketplace-nav-actions {
+    right: 14px;
+    gap: 7px;
+  }
+}
+
+@media (max-width: 1120px) {
+  .marketplace-desktop-header {
+    display: none !important;
+  }
+
+  .marketplace-mobile-header {
+    display: block !important;
+  }
+}
